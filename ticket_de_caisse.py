@@ -11,7 +11,7 @@ remise = total * remise_ / 100  # 37.5 * 10 / 100 = 3.75
 
 a_payer = total - remise
 
-print(quantité, "x", article)
+# print(quantité, "x", article)
 print("Total   :", format(total, ".2f"), "DH")
 print("Remise  :", format(remise, ".2f"), "DH")
 print("À payer :", format(a_payer, ".2f"), "DH")
