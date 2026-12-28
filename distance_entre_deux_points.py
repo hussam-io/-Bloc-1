@@ -13,4 +13,4 @@ dy = (y2 - y1) ** 2
 distance = math.sqrt(dx + dy)
 
 
-print(f"Distance : {distance:.2f}")
+print("Distance :", format(distance, ".2f"))
